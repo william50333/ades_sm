@@ -1,0 +1,5 @@
+vendor/
+.env
+.htaccess
+*.log
+.DS_Store
